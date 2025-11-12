@@ -1,0 +1,1351 @@
+name,department,rating,num_ratings,would_take_again_pct,level_of_difficulty
+Ryan Melvin,Computer Science,3.3,95,56,3.1
+Anna Levin,Biology,4.5,91,78,3.2
+Alexander Gash,Chemistry,4.8,20,95,2.5
+Kimberlee Hunter,Speech,2.9,87,25,3.5
+Dominic Tardivel,Mathematics,4.2,63,81,3.0
+Concha Gomez,Mathematics,2.0,41,28,3.9
+Sonia Katdare,Physics,4.3,16,82,3.3
+Wesley Wright,Art,4.7,6,100,2.2
+Eric Katz,Biology,3.1,24,65,3.8
+Joanne Strickland,Computer Science,4.7,17,94,1.5
+Erin Hansen,Physics,2.4,9,34,3.1
+Lia Roccucci,Chemistry,2.8,6,34,2.8
+Lynn Knight,Mathematics,2.5,257,27,3.7
+Richard Glaves,Biology,5.0,28,100,2.9
+Sanghamitra Niyogi,Sociology,4.1,161,79,2.8
+John Williams,Geology,5.0,1,100,1.0
+Jeremy Cloward,Political Science,4.4,105,78,1.9
+Kristen Koblik,Art History,4.5,100,87,2.4
+Meetal Shah,Mathematics,3.0,72,48,3.7
+Chien-I Chiang,Physics,4.5,49,88,4.1
+Christie Jamshidnejad,Counseling,3.9,42,70,2.1
+William Kayitare,Chemistry,4.0,9,78,2.6
+Sergio Arroyo,Ethnic Studies,4.2,5,80,2.2
+James Arthur,Mathematics,2.3,4,34,4.0
+Rupinder Jagpal,Computer Science,4.3,40,83,2.4
+Roxann Schmidt,English,4.2,9,78,2.9
+Marcos Garcia,English,3.0,51,48,3.6
+Brendan Sullivan,Communication,5.0,19,100,2.1
+Altantsetseg (Alta),Erdenebaatar Economics,3.8,13,70,3.2
+Jamylle Carter,Mathematics,2.6,116,37,3.6
+Laura Burns,Chemistry,3.3,110,35,4.4
+Mathieu Razavian,Engineering,3.9,13,70,2.9
+Robert Abele,Philosophy,2.8,180,43,4.1
+Ray Faulkenberry,Psychology,4.7,138,94,1.7
+John Thomas,English,3.7,102,68,3.0
+Joshua Stein,English,1.8,51,15,4.2
+Elizabeth Matlock,Mathematics,4.1,46,72,3.0
+Eric Zell,Speech,4.8,44,98,1.7
+Monique Iles,English,4.1,21,72,3.1
+Jean Chiar,Science,3.3,75,51,3.8
+Katrina Keating,Mathematics,4.3,64,85,2.8
+Claudia Abadia,Mathematics,2.8,22,23,2.4
+David Zimring,History,4.0,41,82,3.3
+Darrol Hughes,Sociology,4.8,29,96,2.7
+Chris Marker,Art,4.9,17,100,2.1
+Godfrey Ramos,Sociology,4.6,112,90,2.3
+Youcef Hamida,Physics,4.7,49,96,3.3
+Taylor Oliver,Psychology,4.1,46,79,2.8
+Shanice Robinson,Ethnic Studies,3.9,24,71,3.0
+Caroline Gochoco-Tsuyuki,Chemistry,3.1,11,25,3.8
+Joseph Lipson,Chemistry,3.2,55,53,4.0
+Nolan Higdon,History,4.0,130,80,2.7
+Shannon Padilla,Speech,4.5,95,87,2.3
+Munlok Lum,Mathematics,3.0,95,40,3.2
+Chris Capozzo,Psychology,4.8,104,96,2.4
+Jamie Nakama,Anthropology,4.0,52,75,2.8
+Shelly Pierson,Health Science,1.5,24,17,4.2
+Kristen Colchico,Health Science,3.0,173,39,3.2
+Lindsey Lang,Mathematics,4.2,129,70,3.5
+Lisa Hoffman,Art,3.6,11,64,2.7
+Andrea Medina,Film,4.0,8,63,1.4
+Kitran Colwell,Physics,4.6,40,95,4.0
+Qi Zhu,Architecture,4.4,17,89,2.4
+Brenda Gonzalez,Counseling,5.0,3,100,2.0
+Brandon Ignatowski,Health Science,3.7,21,57,3.5
+Cyrous Ahmadieh,Mathematics,3.5,15,54,3.0
+Jason Chan,Business,3.0,2,50,3.0
+Paula Leon-Bravo,Mathematics,4.0,97,74,3.2
+Caitlin Ensign,Biology,4.6,18,89,2.7
+Essmaiil Djamali,Chemistry,3.9,13,62,3.5
+Jenny Freidenreich,Mathematics,3.3,141,61,3.6
+Ron Mac,Aluso Accounting,4.1,38,87,2.5
+James Blair,Business,3.0,2,50,3.0
+Steve Johnson,Anthropology,2.9,130,69,1.9
+Carlos Bazua,Anthropology,4.5,84,85,2.5
+Carmina Quirarte,History,4.1,59,77,2.4
+Joann Denning,Graphic Arts,4.2,50,82,2.9
+Daniel Cornejo-Warner,Ethnic Studies,3.9,39,65,2.8
+Troy Bennett,Computer Science,3.8,23,77,3.8
+Kamara Taylor,Psychology,2.8,22,46,2.6
+Arthur King,Art,4.0,16,70,2.5
+Kimberlee Koym,Film,2.5,15,31,2.7
+Bryanna Fong,Arroyo Sociology,5.0,1,100,1.0
+Katherine Graham,History,1.6,22,19,4.3
+Rostislav Smirnov,Mathematics,2.7,18,50,3.4
+Katie Graham,History,2.5,116,31,3.9
+Micheal Colson,English,1.3,12,9,4.1
+N/A,N/A,N/A,0,N/A,N/A
+Edward Collins,Geography,3.0,26,32,3.2
+Daniella Blackburn,Computer Science,1.9,13,16,3.5
+Lori Rogala,English,3.9,35,55,3.2
+Carrie England,English,2.3,3,34,2.0
+Michael Colson,English,2.8,98,41,4.2
+John Polos,Biology,4.8,62,95,2.9
+Sally Graver,Anthropology,5.0,10,90,1.8
+Mickey Huff,Social Science,3.8,13,77,3.2
+Beth Prosnitz,Sociology,2.6,12,28,3.4
+William Andreopoulos,Computer Science,3.7,9,78,2.1
+Dan Smith,Mathematics,5.0,1,100,3.0
+Jason Jackl,English,4.3,12,92,2.4
+Lawrence Rasheed,Ethnic Studies,1.5,2,0,4.5
+John Rodriguez,Physics,3.1,74,40,4.2
+Jacob Van,Vleet Philosophy,4.6,57,88,3.0
+Teresita Saechao,Nutrition,4.4,125,88,3.0
+Peter Willett,Mathematics,2.8,140,31,4.1
+Gene Khaja,Computer Science,2.8,69,49,2.0
+Jay Jackl,English,4.1,26,81,2.9
+Jaimie Kenney,Biology,3.0,1,0,4.0
+Farooq Ashraf,Mathematics,2.9,45,47,3.5
+Mark Dietrich,Computer Science,3.9,64,72,3.4
+Renee Swindle,Languages,3.4,68,53,3.4
+Bryan Clarkson,Biology,4.2,66,64,3.8
+Zeina Abbas,Physics,3.0,1,0,1.0
+Joseph Almeida,Mathematics,3.5,17,69,2.9
+Andrew Morgan,Communication,4.1,14,72,2.4
+Craig Gerken,Chemistry,2.8,86,32,4.0
+Shahbaz Shahbazi,Business Administration,3.3,40,50,3.0
+Bethallyn Black,Biology,3.9,11,64,1.8
+Michelle Eyestone,Horticulture,5.0,5,100,2.2
+Paul Pitner,Psychology,4.5,99,87,1.7
+Melissa Jacobson,History,2.8,52,34,3.3
+Xinyi Lai,Computer Science,3.0,42,48,3.4
+Sam Needham,Mathematics,3.0,27,53,3.4
+E Fischer-Mikolavich,English,4.3,19,85,3.2
+Trevor Jule-Frost,English,4.1,12,84,2.3
+Erik Zell,Communication,5.0,3,100,2.0
+Rebecca Thomson,Child Development,5.0,2,100,1.5
+Anne Petersen,Chemistry,3.5,97,60,3.8
+Axel Duwe,Medicine,3.5,43,50,4.2
+Jennifer Lyons,History,4.3,17,83,2.7
+Lindsay Wylie,Mathematics,4.4,49,84,2.7
+Matthew Powell,History,3.3,152,56,2.7
+Dana Krider,Busche Psychology,4.7,99,93,1.9
+Shakila Tobwala,Chemistry,4.6,30,87,3.0
+Matthew Fein,Biology,4.5,26,81,3.6
+Donna Kimmel-Lake,Administration Of Justice,5.0,9,100,2.1
+John Fogli,Business,4.5,75,90,2.6
+Darren Phalen,Communication,4.9,52,98,2.0
+Jennifer O'Neal,Social Science,4.3,49,65,1.7
+Michael Strait,Computer Science,4.2,27,71,2.8
+Linda Mc,Pheron Biology,4.9,8,100,1.5
+Anthony Mitchell,History,4.0,1,100,1.0
+Ruth Miller,Humanities,3.5,143,64,2.9
+Kaitlin Bove,Music,3.7,10,56,3.2
+Daniel Bresnahan,English,4.6,9,89,1.8
+Henry Lantzy,Mathematics,3.2,182,54,3.1
+Patrick Moe,Speech,4.8,74,94,2.1
+Ian Thomas-Bignami,English,4.8,69,94,2.5
+Brian Schick,Chemistry,3.2,5,60,2.4
+Helen Lamb,Biology,5.0,1,100,2.0
+Ramona Bautista,Mathematics,2.0,1,0,4.0
+Vineeta Hingorani,Economics,1.8,29,18,4.1
+Adam Perry,Communication,4.5,65,87,2.5
+Robert Trujillo,Criminal Justice,5.0,2,100,3.0
+Brandon Reyes,Science,4.8,81,94,2.7
+Keith Callerame,Physics,2.4,32,29,4.1
+Caitlin Phalen,Communication,4.3,39,84,2.7
+Hajera Ghori,English,4.5,38,87,1.7
+Grady Pierroz,Biology,5.0,5,100,1.8
+Cassandra Sciortino,Humanities,4.2,30,80,2.9
+Shirley Rubin,Anthropology,5.0,25,100,1.3
+Marcus Vincent,Mathematics,4.2,19,79,2.8
+Jessica Hughes,English,4.3,12,75,3.7
+James Walker,Geology,3.0,9,56,2.9
+Sam Johnson,Computer Science,3.1,8,50,2.5
+Tom Wilmott,Economics,3.6,7,58,2.7
+Kandres Halbrook,Biology,5.0,1,100,3.0
+Catherine Stitt,Mathematics,3.8,105,63,3.7
+Micheal Guo,Chemistry,3.5,27,56,2.7
+Seanna Ziehlke,Biology,4.2,21,77,3.2
+Pauline Chavez,English,5.0,1,100,2.0
+Cathy Fitzgerald,English,3.6,74,60,3.4
+Vincent Van,Veen Psychology,4.1,21,86,2.2
+Robert Hawkins,Communication,4.6,121,91,2.3
+Zahra Asghary,Mathematics,3.6,68,59,3.5
+Damian Arnaiz,Chemistry,3.3,68,54,3.8
+Jamie Kulp,Chemistry,4.7,37,100,2.7
+Blake Jordan,English,3.9,26,70,3.6
+Matthew Self,Physics,5.0,9,100,3.6
+Muhammed Gheith,Physics,4.0,94,80,3.4
+Quan Lam,Mathematics,3.4,61,48,2.6
+Samantha Francios,History,3.4,26,60,3.0
+Carol Rooker,Biology,3.8,85,62,3.3
+Jeffrey Pollock,Languages,4.1,22,82,2.9
+Bonnie O'Neill,Film,3.1,41,67,2.2
+Ivan Hobson,English,5.0,17,100,2.4
+Julie Hui,Anthropology,3.4,21,48,3.1
+Kevin Daly,Biology,4.9,8,100,2.9
+Albert Ponce,Political Science,4.1,112,78,3.0
+Frank Ortega,Sociology,3.2,98,58,2.3
+Sumanjari Das,Biology,4.5,4,100,2.8
+Jeffrey Unruh,Geology,3.0,4,50,4.0
+Nichole Pandev,Biology,5.0,1,100,2.0
+Olesia Parasiuk-Zasun,Mathematics,3.4,49,56,3.5
+Cheryl Davis,Health Science,3.8,43,58,3.2
+Diana Bajrami,Economics,4.0,76,83,3.3
+Christian Morgan,English,4.2,68,81,2.3
+Nick Hedayat,Biology,4.4,35,80,3.1
+Mehdi Bolorizadeh,Physics,5.0,1,100,3.0
+Don Linstad,Mathematics,2.5,23,22,3.2
+Jessica Hughes,Literature,4.4,11,82,2.7
+Sarah Mc,Carter Mathematics,5.0,94,100,1.6
+Caterina Pentcheva,Computer Science,3.9,84,60,2.1
+Arman Catterson,Psychology,4.9,89,97,2.0
+Jill Rogers,English,3.9,33,69,2.9
+Mauricio Najarro,Accounting,4.3,31,77,2.8
+Diana Mircheva,Mathematics,3.6,67,64,3.2
+Bridgitte Schaffer,History,2.7,66,40,4.0
+Paul Villa,Speech,4.6,28,86,2.2
+Arnoldo Bolanos,Physical Education,4.9,9,100,3.2
+Kathryn Eigen,History,3.4,56,58,3.1
+Yasaman Movahedi,Psychology,5.0,10,100,1.5
+Paul Sasse,Science,3.8,206,50,3.8
+John Corbally,History,4.5,146,85,3.2
+Anna Somayeh,Sohi Mathematics,3.7,78,63,2.9
+Elizabeth Gand,Art History,3.8,77,57,3.1
+Felicia Perez,Psychology,4.7,66,99,1.5
+Seyyed Khandani,Engineering,3.9,55,72,2.8
+Kit Newton,Mathematics,3.7,54,69,3.4
+Lorna Valentine,English,2.9,52,38,3.9
+Charles Needham,Mathematics,2.8,44,50,3.5
+Eli Moore,Mathematics,4.3,20,75,3.0
+Lester Abesamis,Philosophy,5.0,3,100,1.7
+Krishna Lamichhane,Physics,4.2,54,90,3.1
+Akihiko Kumakura,Languages,4.9,33,96,2.2
+Servando Pineda-Carranza,Mathematics,4.5,53,83,3.1
+Faramarz Mortezaie,Computer Science,2.5,23,22,3.2
+Jo Ann,Conrad History,1.1,9,0,4.6
+Matt Zebley,Music,4.6,156,90,2.5
+Laura Lo,Computer Science,3.8,61,69,2.9
+Richard Cartwright,English,2.7,36,37,3.2
+Erika Wenstrom,English,4.3,75,81,3.6
+Cailin Mullins,Physical Ed,3.2,41,38,3.5
+Maya Yamato,Science,4.9,34,98,2.5
+Mike Wallace,Computer Science,3.8,18,67,2.5
+Kelsey Paiz,Communication,4.2,9,78,3.0
+Beth Mc,Brien Fine Arts,4.3,55,86,2.7
+Kristen Mc,Leran Administration Of Justice,4.7,17,95,2.7
+Laurie Sample,English,2.6,17,47,3.1
+Janet Mason,Family Studies,3.6,75,82,2.2
+Janet French-Rafael,Languages,1.9,15,8,4.3
+Lauren Eastland,Anthropology,2.7,67,35,3.8
+Heidi Goen-Salter,English,4.8,54,83,2.9
+Danny Arnaiz,Chemistry,4.2,6,84,2.7
+Adhitya Mohan,Mathematics,4.8,68,95,2.9
+Bridget Schaffer,History,3.4,20,60,3.9
+Andrew Rush,Biology,3.4,7,58,3.6
+Diane Lawrence,Chemistry,4.6,74,87,3.0
+Barbara O'Neil,Film,4.3,6,84,2.0
+Ashley Gardini,Architecture,4.8,51,93,1.8
+Crina Orac-Sayre,Chemistry,4.8,32,86,2.6
+Adam Bessie,English,4.1,122,70,3.7
+Chris Mercer,Anthropology,4.3,173,77,2.7
+Randy Weaver,Administration Of Justice,3.5,15,45,2.5
+Mark Bautista,Ethnic Studies,5.0,7,100,1.7
+Mike Quinn,Geography,3.8,66,60,3.3
+Graham Bowman,English,3.8,46,60,2.9
+Robert Di,Matteo Art,3.1,19,48,2.4
+Nicole Sims,Speech,4.7,13,93,1.9
+David Hevel,Graphic Arts,3.4,5,60,3.2
+James Wilson,English,4.6,42,91,2.9
+Kemi Aladegbami,Computer Science,2.2,19,15,3.4
+Jason Mayfield,Geology,4.0,63,68,3.6
+Christopher Longenecker,Political Science,4.6,9,89,2.2
+Abdolkhalegh Bordbar,Chemistry,1.1,12,0,4.5
+Katy Agnost,English,4.7,65,93,2.1
+Dorian Eidhin,English,4.3,26,88,2.5
+Hank Stalica,Computer Science,4.0,51,74,3.2
+Heidi Kolen,Computer Science,3.7,44,72,2.4
+Jean Ruehl,Chemistry,4.1,66,73,4.1
+My Huynh,Mathematics,4.8,59,99,2.1
+Nicholas Vasallo,Music,4.8,36,97,1.9
+Douglas Dildine,Theater,3.0,35,32,2.6
+Liz Cabiles,Business Administration,4.5,24,94,1.8
+Kacey Vander,Vorst Biology,5.0,5,100,2.4
+William Parks,Mathematics,2.2,84,27,2.9
+Matt Munday,Counseling,4.9,53,97,1.8
+David Pintado,Health Science,4.4,43,91,2.7
+Shiori Greller,Languages,4.2,15,75,2.4
+Laura Jones-Hagata,Psychology,4.9,46,92,2.0
+Katie Zeigler,English,4.9,16,100,2.5
+Mackenzie Preble,Biology,5.0,6,100,2.2
+Jane Fisher,Art,3.7,29,55,3.4
+Durrain Ansari-Yan,Health Science,4.7,26,93,2.3
+Tarra Lyons,Art,2.0,10,20,3.8
+Monica Brennan,Computer Science,5.0,3,100,1.0
+Scott Mac,Dougall Political Science,3.3,120,43,3.3
+Martha Laham,Business,4.4,79,92,1.9
+Glenn Scott,Mathematics,4.5,78,90,3.2
+Marci Cole,Ekberg Biology,4.7,40,98,2.6
+Martin Duwe,Political Science,4.1,22,67,2.5
+ben schiffman,Mathematics,2.7,6,50,3.2
+Farzan Riazati,Mathematics,3.7,39,76,2.5
+Jon Williams,Geology,5.0,2,100,3.0
+John Kropf,Social Science,4.9,128,97,1.8
+Read Vanderbilt,Mathematics,4.3,59,76,2.9
+Lynn Huang,English,3.1,53,50,3.6
+Cynthia Dickerson,Psychology,3.2,15,40,2.3
+Keri Du,Laney-Greger English,4.9,65,97,2.3
+Linda Noveroske-Tritten,Art History,4.3,44,85,1.9
+Zach Straus,Mathematics,4.3,25,84,2.4
+Sean Williams,Music,4.3,6,67,2.2
+Scott Miller,Music,3.8,4,75,3.0
+Nicole Hess-Diestler,Theater,4.5,56,77,3.0
+Yasser Moten,Communication,4.7,27,89,2.6
+Patricia Allred,Geography,3.0,21,54,3.2
+David Badal,Mathematics,4.6,39,88,2.7
+James Sullivan,History,3.5,15,60,3.0
+Tiffany Sargent,Economics,4.8,8,88,1.9
+Alan Haslam,English,4.8,82,96,1.8
+Binita Sinha,Geography,3.3,56,64,3.2
+Ellen Beaulieu,Chemistry,4.1,55,73,3.8
+Nicholas Amato,Computer Science,4.7,51,95,2.4
+Martina Ebesugawa,Child Development,4.3,25,80,3.1
+Matthew Fraund,Chemistry,4.8,23,92,3.3
+Noorullah Wardak,Mathematics,3.8,36,72,3.0
+Monika Moore,Geography,4.6,4,100,1.8
+Carrie Million,Education,5.0,3,100,2.3
+Christine Hartmann,Psychology,5.0,2,100,2.5
+Julie Lucca,Health Science,5.0,1,100,1.0
+Susan Parkinson,Biology,3.8,74,62,3.7
+Daniel Seth,Biology,3.4,20,100,4.0
+Beverly Symmank,Chemistry,4.2,20,95,3.7
+Maria Dorado,Counseling & Career Planning,4.9,15,100,1.2
+Amber Shields,Film,4.6,14,86,1.9
+Amanda Perez,Psychology,3.5,12,50,2.7
+Christina Mc,Dade Languages,5.0,6,100,2.7
+Wayne Larson,Chemistry,4.8,102,96,2.9
+Lyndsey Ciabattari,Biology,4.7,12,84,2.5
+D. Keith,Mikolavich English,4.3,146,76,3.6
+Jeannie Chiu,English,3.3,52,69,2.4
+Jay Patel,Accounting,4.9,16,100,2.8
+Shawn Kammerer,Engineering,5.0,3,100,2.7
+Kyung-Min Lee,Physics,5.0,2,100,2.0
+Hannah Tandeta,Art History,2.9,64,39,3.6
+Laura Feren,Psychology,3.6,54,63,2.1
+Concetta Gomez,Mathematics,1.8,24,17,4.0
+Renato Escudero,English,2.9,17,48,4.1
+Julie Walters,Mathematics,4.8,159,95,2.7
+James Hoffmann,Science,4.8,107,96,3.6
+Jason Carrick,English,3.6,55,49,3.7
+Chris Vettel,Music,4.7,46,98,1.7
+Carla Paganelli,Art,3.5,32,46,2.8
+Juan Villicana,Science,5.0,17,100,1.5
+Meera Bhadra,Psychology,4.4,14,79,2.1
+Kim-Yo Hsieh,Biology,3.6,11,64,3.4
+Meghan Westlander,Physics,5.0,8,100,2.6
+Kimyo Hsieh,Biology,3.8,6,67,3.7
+Christopher Rasmussen,Humanities,3.2,109,56,3.3
+Kathryn Wilson,Chemistry,3.4,43,54,3.8
+Nicole White,Art,4.7,14,93,2.0
+Matthew Zebley,Music,4.3,7,86,2.6
+David Foulds,Film,4.9,58,99,2.4
+Matt Lee,Biology,4.3,43,87,3.4
+Lisa Drummond,Theater,4.7,36,97,2.3
+Shuleen Martin,Physics,3.8,33,67,2.7
+Sahra Bhimji,Film,4.5,15,87,3.1
+Nina Goloubeva,Health Science,4.9,12,100,2.6
+Clarence Lee,Health Science,3.8,6,67,4.3
+Allan Lacayo,Business,4.3,144,88,2.2
+Jerome Crichton,Psychology,3.3,67,57,2.7
+Kimberly Valmore,Dance,2.6,61,23,3.2
+Mohammed Panahandeh,Engineering,1.8,41,12,3.7
+Anjana Parker,Chemistry,2.5,27,38,3.8
+Eva Shapiro,Economics,4.6,7,86,2.7
+Hadei Niloufar,Chemistry,4.0,1,100,3.0
+John Freytag,Science,4.7,118,96,3.4
+Kwai Chan,Mathematics,4.0,58,81,2.6
+Toru Sugita,Art,3.9,37,67,3.7
+Mariam Worsham,Business,5.0,23,100,1.3
+Marisabel Etter,Biology,5.0,6,100,3.0
+Helen Helen,Killeen Biology,5.0,1,100,2.0
+Darrol Hughes,Social Science,4.5,153,97,3.1
+John Hanecak,Speech,4.3,129,81,2.5
+Mary Ann,Irwin History,2.5,83,18,3.4
+Laury Fischer,English,4.3,77,89,3.9
+Amy Raymond,Art History,4.9,62,96,2.4
+Ji Yeon,Shin Geology,4.6,39,88,2.9
+Marcelle Levine,History,4.7,39,93,1.9
+Renee Swindle,English,3.7,30,63,3.6
+Cheryl Davis,Nutrition,4.5,19,85,2.6
+Meldy Langager,Business,2.0,17,24,3.8
+Megan Moore,Health Science,4.0,12,75,3.2
+Raine Dougan,Counseling & Career Planning,5.0,9,100,1.3
+Attila Rostas,Film,5.0,6,100,2.2
+Sterling Farrance,English,4.4,5,80,3.0
+Monica Olmedo,English,3.0,1,100,1.0
+Abra Berman,Theater,5.0,1,100,2.0
+Kimberly Taugher,Biology,4.7,69,89,2.9
+Rick Gelinas,Biology,3.3,63,52,3.8
+Bret Peppo,Music,4.4,60,82,1.6
+Natalya Lebedeva,Economics,2.1,58,28,4.0
+Chalisse Ganzell,Forgette English,4.0,55,63,3.1
+Brian J.,Raymond Mathematics,4.3,49,78,2.6
+Steve Narin,Mathematics,4.1,34,75,3.1
+Luis Escobedo-Sierra,Languages,4.2,29,77,3.0
+Nadia Biglari,Chemistry,3.0,20,50,3.4
+Devaney Knight,Psychology,3.9,16,69,2.6
+Ken Vonberg,Computer Science,3.3,12,29,1.7
+Gayle Reznikov,Health Science,1.1,9,0,3.7
+Alice Pevyhouse,Physics,3.1,7,58,2.6
+Leo Bersamina,Art,4.3,53,85,2.9
+Janice De,Gray Chemistry,3.0,41,40,4.0
+Michael Noonan,Administration Of Justice,4.8,19,95,1.8
+Dorian Eidhin,Writing,3.9,44,66,3.1
+Amer Araim,Political Science,3.0,63,59,2.1
+Amanda Rittenhouse,Women's Studies,4.6,42,87,1.6
+Aleksandr Pevzner,Biology,3.5,16,57,3.6
+Angela Oliva,Health Science,5.0,3,100,2.3
+Daniel Abbott,Architecture,4.3,26,86,3.0
+Ciesiolkiewicz Ireneusz,Architecture,4.7,17,94,3.1
+Elizabeth Keddy,Science,3.6,38,58,3.7
+Souleymane Gueye,Economics,3.4,88,62,3.4
+Mike Scalzi,Philosophy,3.4,54,53,3.0
+Steven Storer,Communication,4.8,167,93,2.8
+Jacob Vanvleet,Philosophy,4.5,87,85,2.7
+Karen Gard,Biology,4.6,69,95,3.0
+Susan Burgess,English,4.0,48,70,2.9
+Achilles Speliotopoulos,Physics,3.6,62,65,4.5
+Anthony Gonzales,English,4.6,83,88,2.4
+Damien Martin,Physics,4.0,12,50,4.3
+Ken Zeglin,Economics,4.6,5,100,1.2
+Bruce Cook,Music,3.9,116,85,2.6
+Doug Cembellin,Film,4.3,33,82,2.2
+Christopher Danko,Business,2.0,9,13,3.8
+Kent christianson,Physics,2.0,4,25,4.0
+Brianna Michaud,Science,5.0,2,100,2.0
+Jason Pogue,Biology,5.0,1,100,2.0
+Joshua Coito,English,4.8,39,100,3.1
+Amr Elkady,Computer Science,3.9,247,83,3.5
+Karl Mc,Dade Fine Arts,4.5,34,87,2.4
+Jacqueline Bergman,Nutrition,4.5,17,89,2.1
+Jason Fell,Chemistry,4.6,10,100,1.9
+Randall Creighton,Music,4.0,4,67,2.8
+Erwin Parco,Engineering,5.0,8,100,1.6
+Derene Hinchliff,Business,5.0,6,100,2.2
+Daniela Johnson-Rongstad,Communication,4.5,55,84,2.6
+Kristi Fox,Biology,3.6,31,59,3.7
+Lynette Montgomery,Fine Arts,3.5,24,60,3.1
+Christopher Yen,Health Science,4.3,14,86,2.8
+Ryan Buckley,Business Administration,5.0,8,100,2.0
+Tory Hansen,Social Science,5.0,1,100,2.0
+Megan Ferrara,Humanities,4.3,100,80,2.6
+Joseph Hickey,Chemistry,3.8,107,70,3.8
+Teresa Inchauspe,Biology,4.0,46,63,3.0
+Paul Hrycewicz,Computer Science,3.8,27,63,3.8
+Marian Blackwell-Stratton,English,2.0,18,20,3.8
+ricardo kayanan,Design,5.0,2,100,1.5
+Jocelyn Gomez,Ethnic Studies,2.4,8,38,1.4
+Todd Steffan,Counseling & Career Planning,5.0,8,100,1.3
+Mark Rinker,Mathematics,4.4,93,94,2.0
+Rayshell Clapper,English,4.8,56,93,2.2
+Amelie Brown,Library,1.9,7,15,4.0
+Eric Clanton,Philosophy,3.4,5,60,2.4
+Martina Ebesugawa,Education,5.0,3,100,1.3
+Kelvyn Moran,English,4.7,37,88,2.6
+Blake Longfellow,Speech,4.7,33,85,1.5
+Maria Ku,Business,4.4,58,85,3.6
+Lamine Akaba,Economics,3.4,46,53,3.4
+David Chong,Music,1.0,4,0,3.0
+DR. Gamal,Biology,4.2,29,77,3.2
+Yumi Kosaka,Languages,4.8,24,96,2.4
+Erin Palmer,Chemistry,4.6,45,92,3.4
+Carolyn Warren,Counseling,1.9,12,17,2.1
+Nicholas Settineri,Chemistry,5.0,5,100,2.6
+Mona Khabiri,English,4.2,39,83,2.6
+Azim Khan,Biology,4.2,73,80,3.9
+Lee Rode,Psychology,4.5,211,96,2.1
+Lisamarie Russo,Languages,4.7,19,95,3.0
+Michael Klieman,English,3.2,16,43,3.0
+Kristina Boynova,Languages,4.8,25,92,2.6
+Will Springhorn,Theater,4.8,27,96,2.7
+Bijan Houshiar,Computer Science,3.8,21,77,2.2
+Christopher Danko,Accounting,1.8,10,15,4.3
+Natasha Kleit,Architecture,4.0,14,86,2.7
+Lacayo Allan,Business,5.0,5,100,1.8
+Charles Shackett,English,2.8,117,43,3.6
+Louise Laemmlen,English,4.7,9,100,3.2
+Alexandra Dutton,Art,5.0,4,100,1.5
+John Vanderbilt,Mathematics,4.1,44,43,2.8
+Stephanie White,Sociology,1.5,2,0,4.0
+Dean Covalt,Chemistry,3.5,62,60,3.8
+Melinda Cole,Languages,5.0,19,100,1.8
+Lara Dutto,Architecture,4.0,8,75,3.8
+Bashir Shah,Accounting,3.7,14,79,2.0
+Valerie Greene,Biology,4.6,31,86,3.1
+Cheryl Martucci,Computer Science,1.9,107,24,3.4
+Chris Bradley,Mathematics,5.0,8,100,2.1
+An Lam,Computer Science,3.2,12,50,3.2
+Angeline Catena,Geology,3.5,20,60,3.8
+Mehrdad Mohebi,Physics,1.8,23,20,4.4
+Mario Tejada,Computer Science,4.5,37,100,2.1
+Matthew Morrisey,Administration Of Justice,4.3,24,75,3.0
+E Angelakos,Physical Ed,4.1,14,100,1.3
+Mai Hong,Health Science,3.4,8,50,4.6
+Jason Poague,Science,5.0,1,100,3.0
+Laura Wing,Political Science,4.6,38,83,1.9
+Michael Scalzi,Social Science,3.5,29,34,3.2
+Neil Chlarson,Social Science,3.3,6,67,3.3
+Mark Simons,Music,4.3,3,0,1.7
+Katie Johnson,Psychology,5.0,2,100,2.5
+Gong Tian,Languages,5.0,3,100,3.7
+Salina Long,Chemistry,1.0,5,0,5.0
+Takako Nishikawa,Languages,4.7,31,96,2.5
+Fathi El,Amri Chemistry,2.6,5,20,4.0
+Samar Abedrabbo,Biology,4.4,66,85,3.3
+Noelle Lopez,Psychology,4.8,27,93,1.3
+Elizabeth Tomlin,Music,4.3,4,100,2.0
+Karen Bloom,Biology,2.2,44,35,4.2
+Joe Valdez,Construction,3.5,12,100,1.5
+Tony Kashani,Film,3.5,17,65,1.8
+John Fox,Sociology,2.7,9,34,3.8
+Antonia Fannin,English,4.1,64,72,3.6
+Naomi Nezuka,Languages,4.8,29,100,2.8
+Christy Shick,English,4.4,12,50,2.6
+Ryan Rey,Music,3.7,3,67,2.7
+Eric Freidenreich,Mathematics,3.2,109,47,2.9
+Raquel Garcia,Languages,2.4,37,41,4.2
+Joe Zermeno,Biology,3.9,11,73,4.2
+Edward Cruz,Mathematics,3.3,25,64,2.6
+Linda Peloquin,English,3.8,39,48,3.3
+Isabella Mariano,History,2.7,6,34,3.5
+Ana Maria,Carbonell English,3.9,16,79,2.8
+Dallas Burton,Physics,2.9,21,58,3.5
+Mickey Huff,History,3.9,118,75,2.6
+Michael Levitin,Journalism,4.0,8,63,3.1
+Noah Schillo,Geography,2.2,9,12,3.1
+Ashley Erickson,Engineering,4.3,15,74,3.3
+Magdy Hussein,Business,2.0,6,17,1.8
+Ted Walker,Physics,3.7,62,77,3.4
+Julia Willsie,Science,4.6,50,90,3.4
+Sean Nowicki,Art History,3.6,23,66,3.0
+Charles Chau,Chemistry,2.7,3,34,2.0
+Carmen Mc,Neil-Jackson Psychology,4.8,71,98,1.8
+Jacqlyn Vetter,English,4.1,40,83,2.8
+Robert Trempy,History,2.5,31,15,2.8
+Marcelle Levine,Swinburne History,4.8,18,100,1.7
+Nataliya Soboleva,Fine Arts,2.3,3,0,3.3
+Beaulieu Ellen,Chemistry,3.5,2,0,4.5
+J Krivicich,Physics,4.2,31,63,2.7
+Ji Shin,Geology,4.8,10,100,2.4
+Ludmila Kisseleva-Eggleton,Physics,2.3,6,34,4.5
+Michael Miller,Business,4.9,36,98,2.4
+Maria Dawson,Counseling,5.0,2,100,1.0
+Andrea Sorce,Economics,4.5,45,87,3.2
+Manijeh Kashi,Not Specified,3.5,12,67,3.0
+Charles Gibson,Administration Of Justice,5.0,9,100,1.7
+Donald Mac,Lean Chemistry,3.3,4,50,2.8
+Teresa Saechou,Nutrition,5.0,1,100,5.0
+Kristin Osowski,Languages,4.9,17,94,2.2
+James Carroll,Mathematics,4.4,9,89,2.7
+Parastou Nobari,Languages,4.6,39,91,2.5
+Scott Matern,Biology,4.9,23,94,3.4
+Asa Scherer,Mathematics,4.5,70,88,3.0
+Jorge Marquardt,English,3.6,50,45,3.8
+Matthew Mc,Lean Art,4.6,9,100,2.4
+Huiqin An,Languages,3.8,4,75,3.5
+Sydney Alexander,Communication,4.3,8,75,1.4
+Barbara Hewitt,Health Science,3.4,18,65,2.3
+Rebecca Gaydos,English,4.9,7,100,3.0
+Gary Triebwasser,Mathematics,3.3,66,35,3.1
+Kathy Weber,Mathematics,4.0,82,76,3.1
+Tish Young,Chemistry,2.3,50,10,4.2
+Mohammad Panahandeh,Engineering,2.8,4,50,3.8
+Shahin Tajbakhsh,Computer Science,4.7,3,100,2.3
+Baishali Maiti,Mathematics,2.6,37,20,3.6
+James Carroll,Administration Of Justice,3.6,13,47,3.9
+Sarah Earl-Novell,Sociology,5.0,1,100,1.0
+Lisa Orta,English,2.8,135,45,3.8
+Benjamin Olmos,Business,3.7,9,67,2.3
+Debra Moll,Languages,4.3,9,78,3.3
+Megan Hansen,English,4.9,45,98,2.0
+Rachael Webster,Mathematics,2.2,39,31,3.5
+Matthew Morrissey,Administration Of Justice,4.3,51,85,3.0
+Tom Mowry,Mathematics,4.2,142,73,3.7
+Paula Stanfield,Education,5.0,3,100,1.3
+Gary Pieroni,Accounting,2.5,68,41,3.7
+Mathew Munday,Psychology,5.0,8,100,2.0
+Monique Young,Business,3.7,6,84,3.7
+Cyrus Ahmadieh,Mathematics,3.7,21,74,3.2
+Brandon Bailey,Physical Education,1.0,1,0,4.0
+Takemi Tsuruta,Art,5.0,2,100,3.0
+Cory Antonakos,Chemistry,4.3,31,92,3.7
+Stephan Watkins,Business,2.3,17,30,2.9
+Art Mielke,Philosophy,2.0,32,50,3.7
+Shaeehea Hollis,Counseling amp Career Planning,2.4,11,28,3.6
+Brian Schick,Computer Science,3.9,4,67,1.8
+Adithya Mohan,Mathematics,4.4,19,90,3.2
+Shelly Pierson,Biology,1.0,4,0,4.8
+Joyce Pricco,Music,4.8,4,100,1.8
+J. Read,Vanderbelt Mathematics,1.0,1,0,5.0
+James Smiley,Biology,1.7,9,12,4.3
+Nooshin Jamasbi,Mathematics,3.2,47,60,3.5
+Kevin Leeper,Art,4.5,16,88,2.4
+Preston Smith,Mathematics,3.3,73,59,3.4
+Mariano Resendez,Horticulture,5.0,1,100,2.0
+James Adams,Chemistry,3.0,2,50,3.0
+Frederick Vincent,Mathematics,3.2,5,40,3.2
+James Hoffmann,Biology,4.6,9,89,3.9
+Susana Oksenendler,Languages,5.0,2,100,3.5
+Shola Ogunlana,Administration Of Justice,5.0,1,100,3.0
+Doug Michael,Music,4.8,15,100,2.3
+Carina Chiodo,Health Science,5.0,1,100,3.0
+Kelly Kadi,English,5.0,20,100,2.7
+Sandhya Patlolla,Economics,5.0,3,100,1.7
+Sae Na,Hong English,3.0,53,47,3.2
+Nancy Brown,Sociology,3.3,41,59,2.8
+Sherry Ayres,Physical Ed,4.8,15,100,1.7
+Frances Loden,Film,4.3,13,89,2.5
+Lee Moore,Communication,3.4,36,53,3.3
+Steven Goldenberg,Physics,1.7,6,17,4.0
+V. Cherkassky,Mathematics,2.2,60,32,3.9
+Trisha Quan,Physical Education,5.0,1,100,1.0
+Clayton Florance,Biology,3.5,6,34,4.7
+Patrick Leong,English,3.2,60,54,3.7
+Marina Crouse,Languages,4.6,42,87,3.2
+Francis Uwagie-Ero,Accounting,3.5,2,100,3.0
+Lindsey Wylie,Mathematics,4.7,3,100,2.3
+Susan Oksenendler,Languages,4.7,12,82,3.1
+Lisa Brager,Biology,4.4,24,95,3.2
+Steve Saric,Chemistry,4.5,8,88,3.0
+Justin Wembes,Counseling,5.0,38,100,1.6
+Anne Kingsley,English,4.7,36,93,2.7
+Peikun Tsai,Computer Science,3.7,33,58,3.2
+Lisa Ang,English,3.6,49,62,3.5
+Tal Skloot,Film,3.6,18,63,1.9
+Lisa Dulberg,Counseling,4.7,3,67,1.7
+R Swindle,English,3.9,36,55,3.0
+Evan Large,Physics,4.4,36,87,3.1
+Emily Moss,Library Technology,4.7,3,100,2.0
+Nathan Yoshino,Chemistry,4.0,1,100,2.0
+Yasmin Trout,Chemistry,2.9,26,47,4.0
+Brian Schaefer,Languages,3.4,61,63,2.9
+Laura Smyrl,Addiction Studies,2.5,31,26,4.2
+Toru Sugita,Fine Arts,4.0,1,100,2.0
+Joseph Smigelski,English,2.9,53,53,3.1
+Heather Gerrish,Health Science,5.0,2,100,2.5
+Tom Anderson,Biology,4.8,12,100,2.8
+Ray Goralka,Science,4.1,58,84,3.5
+Poupak Khazaeli,Parsa Chemistry,4.1,32,67,2.8
+Karen Toloui,English,3.2,49,37,3.5
+Loc Huynh,Computer Science,3.0,12,23,2.1
+Owen Lee,Music,4.4,41,75,2.8
+Khrystyn Pamintuan,Counseling,4.6,10,90,1.9
+Toby Gloekler,Administration Of Justice,5.0,17,100,1.9
+Angela Bever,Education,4.4,10,80,2.1
+Bob Tricca,Chemistry,2.8,2,0,4.0
+Lenore Craven,English,4.0,18,86,3.3
+Tamar Baskind,English,3.1,42,42,2.3
+Lisa Smiley-Ratchford,Sociology,3.7,36,58,2.5
+Ed Trujillo,Theater,4.1,12,80,1.7
+Tara Maginnis,Theater,4.8,8,84,1.6
+Steve Goldenberg,Science,3.6,14,75,3.1
+Rostislav Smirnoff,Mathematics,2.3,3,100,3.0
+Rita Marcon,Biology,3.7,3,67,2.3
+Beatrice Osborne,Mathematics,3.1,71,46,3.0
+Taylor Harrison,Counseling,4.7,3,100,2.7
+Cheryl Mortimer,Economics,2.2,19,0,3.5
+Hopi Breton,Fine Arts,4.8,12,89,1.9
+Jacqueline Ponciano-Babb,Physical Education,3.9,11,75,2.3
+Susan Deicke,Physical Education,4.3,10,100,3.0
+Julie Homi,Music,4.3,3,67,2.3
+Charleen Earley,Journalism,4.8,17,95,1.8
+William Golightly,Physics,3.8,20,47,3.9
+Elizabeth Emigh,Music,4.9,6,100,1.8
+Ryan Wallace,Communication,3.5,4,75,2.0
+Mayo Buenafe-Ze,Ethnic Studies,5.0,1,100,5.0
+Stewart Fogg,Computer Science,3.7,27,55,3.3
+Charles Gray,English,3.1,42,36,2.9
+Amy Zink,English,3.1,28,54,2.7
+Rick Cole,Languages,4.8,42,100,2.0
+Richard Giachino,Film,4.5,4,100,2.5
+Poppy Anderson,Culinary Arts,2.6,5,20,3.8
+Charles Gary,English,4.3,2,100,2.5
+M Jacobson,History,3.0,71,53,3.2
+Jayne Smithson,Anthropology,4.1,102,58,2.3
+Hashim Salih,Languages,4.6,29,89,2.6
+Julia Miller,English,4.3,29,85,2.9
+Michael Aczon,Music,4.6,10,100,2.0
+D Zhiv,Mathematics,2.7,30,0,2.6
+Stephanie Razo,English,4.8,17,95,2.5
+Anne Danenberg,Sociology,4.6,65,94,2.3
+Donna Smith,Journalism,3.8,61,74,2.8
+Melody Keller,Psychology,2.6,8,25,3.4
+Joseph Lambert,Architecture,3.7,6,67,3.3
+Christopher Ybarra,Accounting,2.3,3,34,1.7
+Asad Kabir,Philosophy,2.0,1,0,5.0
+F Loden,Film,3.9,35,74,2.2
+Jose Najarro,Accounting,2.5,15,40,3.5
+Bethlyn Black,Biology,3.0,2,50,3.5
+Vanessa Cotella,Communication,4.1,8,75,2.6
+Jeffrey Smith,Design,4.9,15,100,2.3
+Matthew Daube,Psychology,4.6,14,93,2.8
+Christopher Nicholas,Music,3.3,3,67,3.0
+Holly Kresch,Mathematics,2.7,90,29,3.7
+Pamela Harrison,Administration Of Justice,5.0,7,100,1.9
+Marco Gonzalez,Sociology,4.9,7,100,2.1
+Shannon Padilla,Communication,4.6,9,89,2.3
+Sean Sokol,English,3.6,5,60,3.0
+Chitra Padmanabhan,Communication,4.8,5,100,2.2
+Christopher Price,Philosophy,4.5,40,95,2.8
+Jo Ann,Conrad Women's Studies,1.0,2,0,3.5
+Kiala Givehand,English,4.2,5,100,2.8
+Patrcik Leong,English,5.0,1,100,5.0
+Bill Wolter,Music,4.3,14,100,2.8
+Julia Flanagan-Schmidt,Languages,4.1,11,50,2.1
+Michael Kasin,Law,2.0,19,22,4.3
+Eric Handy,Counseling amp Career Planning,4.5,56,92,2.3
+Kyle Whitmore,Communication,4.8,29,94,2.8
+Anthony Chuma,Chemistry,2.9,6,0,3.2
+Linda Tran,Business,5.0,5,100,1.6
+Michael Cheung,Languages,3.5,26,73,2.9
+Dmitriy Zhiv,Mathematics,3.0,1,100,3.0
+Emma Rogers,English,4.2,24,80,2.8
+Corinne Gray,Physics,3.8,16,63,3.1
+Steve Youn,Computer Science,2.5,21,55,2.8
+M. Cole,Languages,4.7,9,100,2.3
+Deborah Lee,History,2.1,24,34,3.6
+C Florence,Biology,3.8,16,60,4.1
+Kamela Peart,Psychology,5.0,1,100,1.0
+J Najarro,Business,3.8,38,70,2.4
+Scott Glenn,Mathematics,5.0,6,100,3.3
+Sherry Sank,Health Science,4.3,41,84,1.4
+S. Pierson,Physical Education,3.9,25,50,2.5
+Neil Pettijohn,Philosophy,3.6,14,65,3.1
+Alex Jackson,Art,4.7,17,100,2.1
+Fenno Ogutu,Sociology,3.4,120,62,2.5
+Rosy Lomeli,Counseling & Career Planning,3.4,26,55,1.9
+Harmen Sidhu,Physical Education,5.0,6,100,1.3
+Suzanne Sparacio,Biology,3.8,12,63,2.8
+Emily Chu,Chemistry,5.0,2,100,3.0
+Claudia Hein,Chemistry,4.3,44,95,2.8
+Vladimir Cherkassky,Mathematics,2.7,3,34,3.7
+Miriam Worsham,Business,4.8,17,94,2.0
+Nicole Irias,Chemistry,2.9,15,40,3.7
+Stacey Norman,Education,4.6,7,86,2.1
+Valerie Colber,Computer Science,1.8,94,14,4.1
+Jessica Wong,Chemistry,1.9,17,24,4.2
+Aholibama Escobar,Chemistry,2.8,18,39,3.7
+Arek Puzia,Accounting,4.5,53,89,3.1
+Carol Brown,English,3.3,41,58,2.7
+Rick Flores,Music,4.8,8,50,2.3
+Vincent Shuali,Physics,4.1,10,80,2.9
+Mohamad Eisa,Accounting,2.7,50,33,4.1
+Stephen Dove,Art,4.8,4,100,1.3
+Iffat Batool,Chemistry,2.8,25,38,3.0
+Matt Anderson,Computer Science,4.6,4,100,3.5
+Emmanuel Akanyirige,Mathematics,1.7,163,13,3.7
+Charles Kimball,Engineering,3.0,1,0,4.0
+Gargi Kulkarni,Biology,4.6,7,86,3.6
+Mohamed Eisa,Accounting,2.8,19,38,4.2
+Cristoforo Forsyth,Political Science,3.4,13,60,2.5
+Maitreyee Chandra,Biology,4.1,22,100,3.1
+Gabriel Glickman,History,5.0,5,100,1.8
+Mary Divin,Chemistry,5.0,1,100,4.0
+Amanda Montei,English,4.4,18,89,2.4
+Mike Harris,Biology,4.7,13,100,2.9
+Caiqun Yu,Chemistry,3.7,11,64,3.3
+Carolyn Seefer,Business,4.3,56,83,2.2
+Craig Musburger,Science,3.4,9,34,3.6
+Eric Moss,Business,4.4,38,79,2.4
+Rick Godinez,Art,4.7,32,95,1.9
+Joann Conrad,Anthropology,2.4,24,24,3.1
+Bill Thomas,Art,3.8,17,60,2.5
+Mike Chisar,Physical Ed,3.2,24,34,3.4
+Kylie Smith,Nutrition,5.0,2,100,2.0
+Derek Baure,Physical Education,5.0,2,100,3.5
+Sarah Young,Art,5.0,1,100,2.0
+Sandra Gardiner,English,2.5,23,31,4.2
+Luke Damiani,Art,4.8,6,100,2.0
+William Thomas,English,5.0,1,100,2.0
+Haengku Yoon,Economics,3.0,1,0,3.0
+Kimberly Taugher,Science,2.8,2,0,2.0
+Steve Grant,English,5.0,1,100,1.0
+Trevor Gonzalinajec,Physics,2.7,23,37,4.0
+Lisa Margerum,Biology,4.3,6,84,4.0
+Heather Gravendaal,Business,5.0,1,100,3.0
+Giovanni Biasin,Languages,4.4,9,78,2.4
+Sheree Lin,Languages,3.8,45,58,2.9
+Paul Phalen,Communication,4.8,67,100,2.5
+Jeffrey Miller,Geography,5.0,7,100,2.0
+Rick Godinez,Fine Arts,4.2,10,75,1.6
+Chris Muravez,English,4.2,17,71,2.3
+Robin Smith-Gilbert,Computer Science,2.6,5,40,4.2
+Dorothy Torre,Psychology,4.2,81,85,1.8
+Ronald Page,Mathematics,3.9,13,34,2.9
+Erin O'Donnell,Languages,2.8,2,0,1.0
+Commodore St.,Germain Chemistry,4.0,8,88,2.6
+Oliveira Willer,Chemistry,3.0,6,17,4.2
+Loc Hunyh,Computer Science,3.2,15,78,2.9
+Danielle Odom,Counseling & Career Planning,5.0,1,100,1.0
+Sergio Verbis,Administration Of Justice,4.8,8,88,2.1
+Richard Ramos,Administration Of Justice,3.7,3,67,2.7
+Eliseo Parra,Biology,2.6,15,34,3.7
+Ratha Ramoo,Economics,2.1,129,19,4.4
+Joseph Krivicich,Physics,5.0,2,100,2.0
+Vida Pavesich,Philosophy,3.3,41,42,2.9
+Fred Kennedy,Computer Science,4.3,27,85,3.3
+Larisa Wiggins,Health Science,4.3,3,100,4.0
+Daniel Cusimano,Anthropology,4.7,31,91,2.5
+Rochelle Burnaford,Psychology,4.7,58,94,2.4
+Kevin Schrecengost,Geology,3.8,4,50,3.8
+Christopher Nickel,Art,3.3,10,60,3.7
+R Schmidt,English,4.4,17,100,3.3
+George Malpass,Engineering,2.5,2,50,5.0
+Deborah Frasier,Chemistry,2.8,23,28,3.2
+Larisa Wiggins,Science,4.7,7,100,2.7
+Amanda Mc,Donell Geology,2.1,10,10,3.6
+Dave Faulkner,Mathematics,3.1,52,52,3.0
+Nathaniel Hallinan,Biology,3.2,6,50,4.0
+Aaron Agostini,Biology,4.6,61,94,3.6
+Charlie Shi,Business,4.5,67,92,1.8
+Terrence Elliott,Music,2.3,3,0,2.3
+Stephen Joyce,Engineering,2.8,8,63,3.1
+Grant Adams,Architecture,4.9,21,100,2.1
+Pauline Vinson,English,3.9,17,75,3.1
+Deborah Fraiser,Chemistry,2.5,7,34,3.4
+Phillip Williams,Mathematics,2.4,25,25,4.0
+Melissa Anisko,Mathematics,4.7,12,100,2.9
+Natacha Cesar-Davis,Psychology,3.4,11,55,1.6
+Mark Alburger,Music,4.1,48,67,2.1
+Ron Rusay,Chemistry,2.9,35,44,3.3
+Nancy Grabow,Languages,4.2,11,67,3.0
+Dave Simkin,Physics,4.4,52,59,2.2
+Jill Buettner,English,4.9,6,100,2.3
+Ken Germann,Business,3.5,25,72,2.4
+Mark Messenger,Fine Arts,4.8,18,100,1.9
+Ira Feldman,Mathematics,1.4,23,0,4.4
+Joel Matthews,Construction,5.0,1,100,2.0
+Katherine Galvan,Biology,3.8,5,80,4.0
+Jeanette Peavler,Computer Science,4.9,7,100,1.7
+T.J. Tabara,Mathematics,3.0,55,50,3.8
+Rebecca Wyler,Biology,4.6,44,94,3.7
+Gerald Olson,Film,2.7,31,44,2.7
+Catherine Gebler,English,5.0,1,100,3.0
+Wanda Bishop,Physical Education,4.5,22,86,1.5
+Richard Kaeser,Mathematics,4.3,31,75,2.0
+Danielle Yancey,Biology,4.5,15,87,3.5
+Andrew Combs,Physics,2.3,21,24,4.3
+Jeannine Stamatakis,Psychology,4.6,15,84,1.1
+Toby Gloekler,Criminal Justice,5.0,1,100,3.0
+Susan Browne,English,3.4,50,72,3.0
+Heather Crowley,Art History,4.0,6,67,3.3
+Yvonne Canada,Counseling,3.8,2,0,2.0
+Daniel Sitzmann,Health Science,5.0,1,100,2.0
+Queen Lane,Business Administration,1.6,10,20,4.5
+Paul Bernhardt,Culinary Arts,4.1,12,100,2.7
+Chris Draa,Culinary Arts,4.8,11,100,3.8
+Brian Mc,Glynn Culinary Arts,4.8,9,100,2.6
+Terrence Elliott,Humanities,3.8,23,71,2.8
+Ronald Browder,Culinary Arts,2.0,3,34,2.3
+Ann Lehr,English,2.2,9,0,2.7
+Monica Morcos,Psychology,3.1,7,58,2.1
+Ed Faulkner,Mathematics,2.8,6,0,3.0
+Evangeline Logan,Architecture,1.0,6,0,3.0
+Carol Jensen,Business,2.2,5,40,2.0
+Abdulrahman Al,Dubaie Biology,1.0,1,0,5.0
+Nadia Fouladian-Tabris,Biology,2.1,16,38,4.3
+Cheryl Wilcox,Mathematics,4.5,75,80,2.4
+Sarah Astarte-Haq,Psychology,3.8,31,56,1.8
+Clint Ryan,Mathematics,4.4,26,87,2.5
+M Akiyama,Psychology,4.8,121,100,1.7
+Isabella Dibari,English,1.6,77,29,4.7
+Mary Snyder,English,4.6,10,90,2.1
+Dee Allen-Kirkhouse,English,2.8,38,44,3.4
+Robert Hasner,Mathematics,2.8,88,38,3.8
+Padmini Parthasarathy,Journalism,4.0,1,100,2.0
+Tony Chern,Computer Science,2.0,34,13,3.0
+Lo Ann,Winkler Business,3.2,33,42,2.0
+Karen Cruz,Biology,5.0,6,100,2.8
+Kent Halden,History,3.4,12,67,2.3
+Svetlana Podkolzina,Mathematics,3.8,29,60,3.2
+Gabel Chong,Engineering,3.6,10,60,3.6
+Erica Bilodeau,Chemistry,4.5,2,100,3.0
+Dorene Mazzone,Political Science,4.2,80,87,2.6
+Daniel Sitzmann,Science,4.8,13,93,3.6
+Katherine Logan,English,2.9,7,29,3.3
+Nick Schneider,English,4.6,13,70,1.9
+Camille Santana,Counseling Career Planning,3.8,4,75,1.8
+Jane Ayotte,Business,4.3,3,100,2.3
+Howard Jordan,Administration Of Justice,4.7,9,100,2.2
+Stewart Lehman,Administration Of Justice,3.6,7,58,2.6
+Lysa Russo,Languages,4.9,109,100,2.5
+Guillaume Fournier,English,5.0,10,100,2.3
+Jacqueline Halm,Humanities,4.3,3,67,3.7
+Bob Eddy,Business,4.2,20,84,1.6
+Margarida Castela,Humanities,3.1,7,58,3.1
+Brian Schaefer,Speech,2.8,4,34,2.3
+Leif Pallesen,Biology,4.1,22,79,3.9
+Jackie Halm,Humanities,3.3,74,93,2.5
+James Noel,English,3.2,6,100,3.3
+Jennifer Murphy,Speech,5.0,7,100,2.3
+Ching Lin,Physics,3.3,7,58,3.3
+Gebler Nancy,English,5.0,1,100,1.0
+James Daly,Psychology,4.1,21,100,2.2
+Ann Krooth,English,2.5,50,48,2.5
+Tom Judge,Mathematics,4.0,5,60,4.0
+Michael Kessler,Culinary Arts,5.0,2,100,1.5
+Marilyn Green,Mathematics,3.2,20,84,3.9
+Debra Stevens,English,3.5,92,68,2.9
+Sandra Galta,Sociology,3.0,2,50,3.0
+Hideo Nakano-Hiraki,Counseling,4.7,3,100,1.3
+Claudia Eckelman,Business,3.4,52,35,2.7
+Ann Piper,Art History,3.6,28,100,3.0
+Elizabeth Mayorga,English,4.6,7,86,2.4
+Eigen KAHistory,N/A,1.3,3,0,3.3
+John Sinsel,Criminal Justice,3.6,36,55,2.5
+. Castro-Gonzales,Mathematics,1.9,20,0,3.9
+Bill Hammond,Computer Science,3.7,10,67,2.4
+Samuel Lipson,Chemistry,4.0,30,87,3.5
+Ray Gilmore,Business,3.1,46,16,2.4
+Hillary Adams,English,4.7,29,100,2.0
+Mary Vasudeva,English,2.6,25,19,3.7
+Helen Demarco,Health Science,4.0,127,72,2.7
+Katherine Watson,Biology,3.8,5,40,4.4
+. Chlarson,History,3.9,48,50,2.6
+Yee Man,Tse Mathematics,4.2,57,84,2.5
+Teresa (Tess),Perko English,4.1,49,84,2.8
+Firouzeh Zandi,Computer Science,1.8,30,17,2.6
+Milagros Ojermark,Languages,4.3,58,100,2.7
+Lisa Ratchford,Sociology,3.5,20,50,1.9
+Gary Budd,English,3.3,76,80,3.3
+Olga Gutkina,Mathematics,4.1,17,80,3.1
+Martha Dixon,Science,3.9,91,69,3.9
+Kevin Martin,Criminal Justice,5.0,1,100,3.0
+Shelley Gillett,Mathematics,4.8,6,100,2.0
+David Marsh,Administration Of Justice,5.0,1,100,1.0
+Demetri Papamichalis,Physics,5.0,1,100,3.0
+Jessica Lopez,Counseling Career Planning,5.0,6,100,2.0
+Jennifer Sawyer,Chemistry,4.0,4,50,2.0
+Anna Karelina,Physics,3.1,9,43,2.9
+Ian Ross,English,3.4,27,56,3.7
+Monte Bairos,Music,3.0,57,43,3.5
+Kris Hammar,Health Science,4.6,51,84,1.6
+Catherine Brewer,Speech,3.1,18,0,3.5
+Elizabeth Eckford,English,4.5,11,82,2.9
+John Robinson,English,4.0,12,67,2.2
+Robert Valcalda,Computer Science,3.5,3,0,2.7
+Ronald Rusay,Chemistry,3.0,1,0,5.0
+Anne Bergland,Mathematics,2.2,39,0,3.4
+Tiffany Higgins,English,2.6,33,30,3.1
+Kat King,English,4.9,13,100,2.5
+Michael Sandberg,History,1.0,1,0,1.0
+Jeff Chon,English,3.7,23,75,2.9
+Anna Glaze,Art History,4.6,7,100,2.4
+Tedmund Munoz,Social Science,4.3,18,100,2.0
+Siavash Karimzadegan,Biology,4.7,3,100,3.7
+Deborah Bauer,Sociology,3.9,15,100,2.3
+Bruce Lerro,Psychology,3.0,51,34,3.5
+Geraldine Quilici,Child Development,3.5,9,63,2.2
+Fahima Bhuyan,Computer Science,4.5,4,100,2.5
+Chieh Kuo,Biology,1.0,1,0,2.0
+Belinda Bush,Biology,3.0,37,58,3.9
+Jeff Idelson,Psychology,4.0,78,77,2.1
+John Masella,History,4.2,45,82,1.5
+Phil Farmer,Mathematics,3.3,29,30,3.8
+Wendy Holt,Health Science,4.8,8,100,1.9
+Ashley Parks,Education,5.0,2,100,1.5
+Coral Chaney,Mathematics,1.0,1,0,5.0
+Kent Haldan,History,1.0,1,0,5.0
+Mason Eastman,Physics,4.1,10,80,3.2
+Rene Sporer,Mathematics,3.9,94,53,3.6
+James Magee,Mathematics,4.6,93,78,2.6
+Selin Apak,Mathematics,4.7,19,93,2.0
+Rachid Allata,Music,3.3,15,67,3.1
+Michael Mc,Dowell Chemistry,2.5,8,38,4.6
+B. Hewitt,Health Science,3.4,65,89,2.4
+Michele Krup,Fine Arts,4.2,40,78,2.6
+Mark Foley,Social Science,3.6,36,40,1.8
+Dore Ripley,English,4.3,23,84,2.6
+Wendy Poling,English,5.0,4,100,1.5
+Kimberlee Staking,Sociology,4.4,16,86,1.6
+Heather Blackmore,Film,4.8,5,100,1.6
+Mike Steinberg,History,4.5,12,89,2.4
+Tom Barber,English,4.6,65,97,2.0
+Felix Wasiak,Science,4.0,4,75,2.3
+Theresa Flores-Lowry,Physical Ed,4.5,40,73,3.1
+Monte Collazo,Mathematics,3.6,67,60,2.9
+Ken Haldan,History,3.3,43,55,2.1
+Kathleen Normington,Communication,3.6,11,64,3.3
+David Yrueta,Mathematics,4.2,6,84,3.0
+John Matthesen,Culinary Arts,5.0,1,100,1.0
+David Emojong,Chemistry,4.3,13,77,3.2
+Lynn Krause,Social Science,3.3,15,50,2.5
+Jim Blair,Business,4.1,17,77,3.0
+Keith Twitchell,Criminal Justice,4.3,20,80,1.8
+Ema Thomas,Art History,3.5,12,67,3.0
+Fernando Gallo,Journalism,4.1,14,86,2.4
+Deya Hill,Social Science,3.9,57,78,2.1
+Bruce Tamura,Languages,4.9,16,100,1.9
+Amer Ariam,Political Science,3.8,2,100,2.5
+Jonathan Knight,Music,5.0,2,100,1.0
+Michael Kassin,Business,5.0,1,100,4.0
+Denise Dinwiddie,English,2.5,25,0,3.7
+Mike Darr,Physical Education,5.0,5,100,1.0
+Todd Davis,English,4.1,28,89,2.3
+Sonoiki Eberechukwu,Health Science,3.6,9,67,4.1
+Sara Hong,English,3.1,7,0,4.1
+Rachel Cunningham,Geography,4.8,8,100,2.6
+Bruno Sablan,English,2.5,8,38,3.8
+Carolyn Martin,English,3.3,3,50,3.3
+Sunshine Kirst,English,4.3,29,78,2.3
+Amit Singh,Mathematics,3.3,14,67,2.9
+Lakshmi Amarachinta,Computer Science,4.4,11,84,2.6
+Laura Rivera,English,4.3,11,82,3.1
+Julia Chang,Biology,2.1,11,37,4.0
+Lauren Cross,Anthropology,3.0,58,28,3.6
+Eva Cohen,Graphic Arts,4.9,8,100,2.3
+Kevin Powell,Accounting,5.0,5,100,2.4
+Caitlin Clausen,Chemistry,5.0,1,100,3.0
+Catherine Mac,Halinski Science,4.1,39,50,3.3
+Steve Takata,Biology,3.9,16,75,4.1
+Karen Long,Science,3.8,16,40,3.8
+Alberto Aranda,Counseling,4.0,1,100,2.0
+D Saldivar,Languages,3.7,9,34,2.2
+Zhao Hao,Physics,3.3,8,50,3.3
+Samantha Shaw,Ward Engineering,3.0,1,0,3.0
+Bruce Brumfield,Engineering,1.0,1,0,3.0
+Ted Blair,Political Science,4.8,12,84,2.3
+Fangfang Song,Physics,3.0,12,67,3.3
+Christopher Fioritto,Mathematics,1.8,5,0,4.2
+Christopher Dudzik,Chemistry,4.0,11,58,3.6
+William Breder,Mathematics,4.3,26,89,2.6
+Steve Pantell,Education,5.0,2,100,2.0
+Sophia Kraemer-Dahlin,English,3.5,2,50,3.0
+Mary Lundberg,English,4.1,41,75,3.0
+Roxanne Schimdt,English,3.8,5,100,3.0
+Russel Holt,Engineering,4.8,3,100,2.7
+James Rawls,History,4.3,41,56,3.2
+M Vasudeva,English,2.4,16,0,4.5
+Sripriya Parthasarathy,Computer Science,4.8,6,100,2.3
+Julie Jaecksch,Administration Of Justice,4.5,2,100,2.5
+Arthur Mielke,Philosophy,1.0,1,0,5.0
+Analisa Brown,Biology,2.5,4,25,3.5
+Jason Lau,Chemistry,2.8,18,50,4.1
+Lynden Krause,History,3.7,11,100,2.8
+Katie Gebler,English,3.6,52,65,3.4
+Ken White,Communication,2.1,164,14,3.4
+Christopher Pollock,Anthropology,4.4,16,88,1.8
+Kenneth White,Film,1.1,10,0,4.3
+Sydney Iturraran,Mathematics,4.0,3,67,4.0
+Jennifer Enzminger,Languages,3.8,22,50,3.4
+Honora Mitchell,English,4.5,8,75,3.0
+Jane Sweet,Languages,5.0,31,100,1.7
+Paul Winsberg,Computer Science,3.7,20,55,3.6
+Pauline Homsi,Vinson English,4.5,11,100,2.8
+Melissa May,Biology,3.3,10,0,4.0
+Margarita Duque,de Castela Humanities,2.0,1,0,4.0
+Les Abbott,Theater,5.0,3,100,4.0
+Freddy Martinez,English,4.5,2,100,3.0
+Al Douex,Health Science,2.0,1,0,4.0
+Leslie Month,Mathematics,3.8,105,85,3.6
+Greg Tilles,History,4.0,54,63,2.0
+J. Rogers,English,4.9,7,100,2.0
+Anthony Grand,Architecture,5.0,2,100,2.0
+Emily Fox,Biology,3.7,11,64,3.0
+Ameer Thompson,Biology,4.9,8,100,2.6
+Jeffrey Johnson,Chemistry,1.8,8,25,4.4
+Iris Bradford,Child Development,1.0,2,0,4.0
+Deidre Rubcich,Psychology,4.8,10,90,2.1
+Barbara Hamm,English,4.9,8,100,1.4
+Jocelyn Brucelas,Business,2.0,2,0,5.0
+Adrienne Calomino,Mathematics,3.7,71,71,2.7
+J Brecha,Mathematics,3.3,20,25,2.9
+Derik Gonzales,Science,4.7,6,100,2.8
+Barbara Sawyer,Journalism,3.3,3,100,3.7
+Jane Brecha,Mathematics,4.0,1,100,2.0
+Vincent Rozalski,Psychology,4.5,6,84,2.7
+James Hardy,Architecture,4.0,1,100,2.0
+Scott Starr,English,5.0,11,100,2.5
+Robert Eustes,Culinary Arts,3.5,17,80,2.4
+Heather Freitas,Mathematics,5.0,9,100,2.8
+Joslynn Mathis,Dance,5.0,4,100,1.8
+Mitra Shahraz,Computer Science,3.0,8,34,3.5
+Sheila Thomas,Anthropology,4.7,6,100,2.7
+A Alabovskaya,Mathematics,1.9,43,25,3.6
+Michael Leonard,Art History,2.5,12,0,3.5
+William Oye,Psychology,4.7,64,100,1.9
+Jenny Moore,English,2.6,5,100,3.8
+Glen Silva,English,3.4,50,67,2.7
+John Van,Camp Chemistry,1.6,5,0,4.6
+Ian Mc,Iver Film,4.4,9,80,1.8
+Brandon Wilson,Business,5.0,2,100,2.5
+Jennifer Murphy,Biology,5.0,3,100,2.3
+G Willis,English,2.9,53,20,3.4
+Andrei Grigoriev,Computer Science,3.3,4,50,3.3
+M. Firouzi,Engineering,3.8,3,100,2.3
+David Kurtzman,Mathematics,3.0,27,20,3.3
+Mary Mazzocco,Journalism,4.1,11,84,3.3
+Catherine Mac,Halinski Biology,4.3,17,67,2.7
+Tina Schrader-Richter,Languages,4.8,12,100,2.4
+R. Millington,Physical Ed,4.6,13,100,1.4
+Kaki Logan,English,4.1,12,75,2.8
+Kent Campbell,Chemistry,3.5,21,67,3.2
+Paul Cruel,Engineering,3.2,9,67,3.1
+Kendra Diaz-Ford,Psychology,5.0,2,100,2.0
+Poopak Parsa-Motivalli,Chemistry,4.0,4,100,2.5
+Skye Dent,Journalism,2.6,6,0,2.8
+Tess Brandt,English,4.3,3,67,3.3
+Andrew Wise,Mathematics,4.0,19,100,2.8
+Jennifer Tejada,Communication,4.6,58,79,2.3
+Andrew Barlow,Social Science,3.7,84,50,3.2
+Helen Kow,Computer Science,4.7,19,100,2.8
+Claudia Martinez,Languages,3.5,24,20,2.6
+Laura Kapitzky,Chemistry,4.5,10,90,3.3
+Larissa Seay,Psychology,3.5,2,50,2.0
+Jeffery Koch,Science,4.0,1,100,4.0
+Avril Angevine,English,4.4,15,50,3.0
+Joseph Gorga,Biology,4.5,70,95,3.3
+Daniel Wasik,Biology,5.0,1,100,4.0
+Courtney Goen,History,4.2,8,75,3.8
+Tanya French,Biology,4.5,33,87,2.8
+Ardalan Moazeni,Engineering,5.0,1,100,1.0
+Patricia Flores,Art History,2.5,3,100,2.7
+Michelle Westbrook,English,2.9,8,20,3.4
+Jon Bendich,Art History,4.8,4,100,1.5
+Ian Ziraldo,Chemistry,2.0,5,20,4.4
+Mark Isham,Counseling,5.0,4,100,1.3
+Gail Sporer,Mathematics,4.0,1,0,4.0
+James Khazar,Graphic Arts,3.5,2,50,2.5
+Rosa Cabrera,English,2.8,17,38,3.9
+Vu Nguyen,Mathematics,4.9,27,93,2.6
+Tim White,Music,4.6,10,0,2.6
+Tom Neely,Mathematics,2.4,5,100,3.8
+Rebecca Triano,Chemistry,3.7,3,100,4.0
+Bryan Vicknair,Computer Science,4.6,16,82,2.5
+Willard Hoskins,Mathematics,4.2,3,100,2.7
+Warren Hirt,Science,4.9,17,100,1.8
+Randolph Leptien,Engineering,5.0,1,100,2.0
+Trung Nguyen,Mathematics,4.9,15,100,2.1
+Gabrielle Weitzel,Biology,3.3,32,86,4.0
+David Vela,English,4.3,112,76,3.6
+Paul Di,Lella Administration Of Justice,4.9,18,100,2.2
+Annie Jollymore,Sociology,3.9,8,86,3.8
+Dana Priebe,Psychology,4.0,1,100,3.0
+Noelle Arms,Theater,5.0,3,100,2.7
+Isabel Izquierdo,Languages,4.1,28,50,2.8
+Seema Saharan,Mathematics,5.0,1,100,2.0
+Neal Skapura,English,2.8,25,0,3.4
+Steven Peterson,Addiction Studies,4.4,5,100,2.4
+Nicole Griffin,English,4.2,17,100,2.5
+Thomas Kim,Mathematics,1.6,10,0,4.1
+Vanessa Forcari,Communication,4.4,5,50,2.2
+Girlie Sison,Chemistry,5.0,1,100,3.0
+Michele Krup,Art,4.3,6,84,2.7
+Salvador Rico,Mathematics,3.7,6,67,2.5
+Garland Brinkley,Economics,1.3,6,0,3.7
+Norma Quan,English,2.3,10,50,3.0
+Gwen Agustin,Psychology,5.0,3,100,2.7
+Daniel Kiely,Library,5.0,1,100,4.0
+T Blair,Political Science,4.6,44,67,2.4
+Dawnika Blatter,Geology,4.3,26,100,2.2
+Michael Ghebreab,Chemistry,1.6,16,15,4.3
+Peter Fuller,Mathematics,2.8,10,25,3.0
+Hazel Crawford,English,5.0,4,100,1.8
+Marybeth Hartshorn,Psychology,4.6,73,87,2.2
+Erika Harden,Geology,5.0,1,100,3.0
+George Arab,Chemistry,4.6,22,90,3.6
+Boris Polishchuk,Mathematics,1.8,18,13,3.4
+Jessica Barksdale,English,3.4,71,58,2.9
+John Perez,Communication,4.8,4,100,2.8
+Ozlem Guclu,Mathematics,4.3,24,80,2.0
+Bryan Mendez,Physics,3.7,9,67,4.0
+Lynn Harden,Geology,1.0,1,0,4.0
+Patricia Rowe,Business,3.1,9,50,2.4
+Kelly Charles,English,5.0,3,100,2.0
+Roger Carne,Mathematics,4.2,42,100,2.6
+Sharon Brown,Psychology,3.8,4,75,1.3
+Ted Nirgiotis,Mathematics,3.8,49,84,3.4
+Brazell Carter,History,2.6,42,30,4.2
+Cameron Fries,Physics,5.0,5,100,3.0
+Darlene Pratt,Addiction Studies,2.7,5,50,3.2
+Rachel Westlake,Mathematics,2.6,7,0,3.4
+Teri Fournier,Psychology,4.7,90,88,1.9
+Seanna Martin,Biology,3.6,21,70,3.8
+Daria Sheikholmolouki,Engineering,2.0,2,0,3.5
+Maura Rabbette,Arts Sciences,4.1,13,75,2.6
+Linda Downing,Languages,4.8,6,100,2.8
+Ali Shokouhbakhsh,Economics,1.9,17,50,4.2
+Katherine Gorringe,Film,2.7,3,67,2.0
+Andy Crockett,English,3.4,4,50,2.8
+David Selby,Political Science,5.0,1,100,2.0
+Daniel Sherrill,Geography,1.0,5,0,5.0
+Valerie Connors,English,4.0,1,100,3.0
+Bani Wilson,Languages,3.5,7,34,2.9
+Klara Libman,Languages,4.5,3,100,2.3
+Leslye Tinson,Psychology,2.5,2,50,2.0
+Robin Polokoff,Nutrition,4.3,23,50,2.3
+Sarah Britto,English,4.3,9,72,2.8
+Colin Sacks,Psychology,4.7,26,100,2.3
+K Harkness,Mathematics,2.9,29,0,3.5
+Gamez Aida,Art,4.2,3,0,1.3
+J. Gothard,English,3.2,9,38,3.3
+Roger Ward,Geology,2.0,1,0,4.0
+Garen Avanessian,Engineering,2.3,43,40,3.4
+Craig Mossman,Chemistry,3.2,18,100,3.1
+Henry Neidermeier,Communication,5.0,4,100,3.3
+Karen Sutton,Psychology,2.0,3,34,2.3
+John Karachewski,Geography,3.0,1,100,2.0
+Jie Wu,Physics,4.1,9,88,3.7
+Lindsey Lanfersieck,English,3.0,5,40,3.4
+Rubina Darakjian,Languages,4.6,8,100,1.8
+Steve Coccimiglio,Physical Education,4.8,6,100,1.0
+Nathan Haese,Chemistry,3.4,6,0,2.8
+Deya Hill,Education,4.2,5,100,2.6
+Laura Hall,Health Science,5.0,4,100,3.0
+Rokeya Khan,Economics,1.5,13,0,3.6
+Glenn Appell,Music,3.0,5,40,2.0
+Douglas Long,Biology,4.0,1,100,2.0
+Eric Wang,Physics,4.0,1,0,4.0
+John Rodriguez,Biology,1.0,1,0,5.0
+Dan Bach,Mathematics,2.6,52,0,3.8
+R Opsata,Communication,4.8,25,100,1.8
+Richard Klier,Mathematics,2.9,18,25,3.0
+Leslie Asher,Computer Science,2.3,25,22,3.8
+Janie Vranicar-Lewis,Education,5.0,2,100,2.5
+Kristin Fitzpatrick-Ezell,English,4.0,1,100,3.0
+Laurie Phillips,English,4.6,8,100,2.4
+rob richert,Film,4.8,5,100,2.0
+Jon Rochmis,Journalism,2.5,2,0,3.0
+Seda Chavdarian,Languages,5.0,12,100,3.4
+Tom Chatagnier,Not Specified,2.9,12,100,3.8
+Christine Coreno,Mathematics,4.1,5,100,3.4
+Bruce Koller,Economics,4.1,37,86,2.4
+Robert Burns,Computer Science,4.2,51,60,2.6
+Patrick Huet,Physics,2.4,11,34,4.6
+Jennifer Breckon,Mathematics,5.0,4,100,3.0
+Joseph Binger,History,3.8,3,100,1.3
+Elsworth Ray,Anthropology,4.0,33,67,2.8
+Norman Lo,Economics,1.5,5,0,4.6
+Cheryl Carter,Counseling,5.0,1,100,4.0
+Jean Hetherington,Geography,4.1,43,60,3.0
+Mei Tsai,Mathematics,1.3,5,0,4.0
+Patrick Tsukamaki,Psychology,5.0,1,100,1.0
+Solemann Gueye,Economics,3.3,12,50,3.0
+Steve Ward,Physical Ed,4.6,8,100,1.5
+Catherine Warren,Psychology,5.0,1,100,1.0
+Reeta Hernes,Psychology,4.8,15,100,1.6
+Queen Mack,Accounting,2.3,3,34,4.0
+Nick Alvarez,Philosophy,2.4,5,20,3.2
+G Castro-Gonzalez,Mathematics,2.1,11,34,4.2
+Tim Murphy,Accounting,4.4,10,100,3.3
+Maureen E.,O' Leary English,4.5,19,100,1.9
+Richard Webster,Mathematics,3.2,5,40,3.4
+Tony Bernacchi,Communication,4.9,10,100,1.1
+Ken Hein,Fine Arts,5.0,8,100,1.4
+Linda Sanders,Biology,3.7,6,0,3.2
+Brian Frank,Engineering,5.0,2,100,1.5
+. Burns,Chemistry,3.3,12,0,3.8
+Glen Barker,Health Science,4.9,6,100,2.2
+Helen Cow,Computer Science,4.0,1,100,3.0
+Charles Gluchowski,Chemistry,2.3,4,0,4.3
+Megan Garcia,English,5.0,3,100,2.7
+Judy Myers,English,4.1,30,100,2.4
+Santina Mongold,Science,4.0,15,100,2.5
+Maureen O'Leary,English,4.5,16,100,2.4
+Ralph Depew,Physical Education,4.7,13,100,2.0
+Linda Kattan,Languages,4.6,6,100,2.7
+Philip Colgan,Addiction Studies,4.9,9,100,3.2
+Joan Means,Education,4.3,5,100,3.0
+Brittany Johnson,English,2.0,8,38,3.6
+Natalie Kellner,Communication,3.8,3,50,2.3
+Dennis Donohue,Mathematics,3.7,10,86,2.4
+Kaushayla Ekanayake,Science,4.7,8,100,2.4
+Katrina Wono,Mathematics,4.1,14,100,2.1
+Martha Dixon,Biology,2.0,1,0,5.0
+Ricky Gallagher,Chemistry,1.0,3,0,4.3
+Cedric Tai,Art,5.0,3,100,2.3
+Scott Star,English,5.0,1,100,2.0
+John Holmes,History,3.1,25,25,2.4
+Peter Churchill,Business,3.0,64,45,2.7
+Grace Hill,Accounting,4.5,27,60,2.6
+Anne Horeis,Chemistry,3.6,35,0,3.4
+Natalia Barcy,English,2.5,2,50,3.0
+Buzz Holt,History,4.0,65,88,2.0
+L Kattan,Languages,4.9,7,100,2.3
+Victor Asemota,Biology,3.0,2,50,4.0
+Bertram Pinsky,Physics,2.7,5,0,3.8
+Maria Rita,Francia Biasin Languages,4.6,13,100,2.4
+Glenda Robinson,English,4.0,2,50,3.0
+Cameron Teichgraeber,Physics,4.2,3,100,3.0
+Ali Kashani,Humanities,2.2,16,0,3.5
+Andrew Crockett,English,2.0,1,0,5.0
+Gwen Augustin,Psychology,5.0,2,100,2.0
+Kaushalya Ekanayake,Chemistry,5.0,2,100,2.0
+Liz Czapla,Mathematics,3.7,39,100,3.2
+Jennifer Johnson,Chemistry,4.7,23,100,2.6
+David Melinkoff,Anthropology,3.0,5,0,1.8
+Diana Firestone,English,3.1,5,0,2.0
+Ryan Weible,Theater,5.0,1,100,2.0
+Vu Nguyem,Mathematics,5.0,1,100,1.0
+Wayne Mc,Kinney Science,4.0,24,34,2.0
+Jim Finnegan,Art,2.5,2,100,3.0
+Daniel Lopez,Communication,3.4,6,67,3.3
+Anthony Ryan,Art,2.5,6,0,3.3
+Amy Wilson,Art,4.8,2,100,2.5
+Terry Solomon-Tilley,English,4.8,4,100,2.8
+Laura Marostica,English,4.9,14,100,1.8
+Mark Grabiner,Biology,4.6,14,100,2.6
+Vicki Millar,Physical Education,3.5,7,100,2.6
+Jasolyn Harris,Sociology,3.9,162,87,2.6
+Gino Forlin,Music,4.5,2,100,3.0
+Christopher Wu,Mathematics,2.6,4,34,3.0
+Gloria Reimer,Accounting,2.7,11,100,1.7
+Donna Saffell,Administration Of Justice,4.0,1,100,1.0
+Megan Reed,English,2.4,35,0,2.9
+Cheryl Mackey,Social Science,4.9,10,100,2.2
+Rosie Prieto,Art History,4.0,6,100,2.8
+Jasmine Wade,English,4.5,2,100,3.0
+Kristine Stolakis,Film,4.0,1,100,4.0
+Dirk Vandepol,Biology,5.0,4,100,2.8
+Sora Aoi,Film,4.0,1,100,4.0
+Wanda Martin-Mc,Gill Physical Education,3.1,15,100,4.3
+Kevin White,Film,5.0,1,100,1.0
+Elizabeth Czapla,Mathematics,4.5,2,100,2.5
+Rosita Harvey,English,2.7,3,0,1.3
+Robert Canchola,Administration Of Justice,4.4,7,0,2.0
+Jobic Chan,Mathematics,1.0,3,0,5.0
+. Lomax,Political Science,4.7,13,100,2.0
+Zahrasadat Alavi,Computer Science,2.8,6,50,1.7
+Parul Khare,Chemistry,3.5,6,75,2.8
+Vernon Small,Chemistry,2.1,5,0,3.2
+Beverly Muller,Health Science,4.1,11,100,2.9
+Dan Reimer,Accounting,2.3,2,100,4.0
+Kathryne Gentzke,Humanities,4.3,12,100,1.9
+Hilary Commins,English,4.8,25,100,1.7
+L Lema,Communication,3.2,25,0,3.0
+Alicia Jensen,Geography,2.0,1,0,4.0
+L Borowski,Chemistry,3.4,27,100,3.4
+Herbert Wong,Psychology,2.5,12,0,3.3
+Jamil Hellu,Art,4.5,4,100,2.8
+Caitlin Mitchell,English,3.8,6,0,3.3
+Cheryll Lemay,Counseling & Career Planning,3.0,5,0,2.2
+Douglas Long,Science,1.9,4,0,4.5
+Ekaterina Fuchs,Mathematics,4.9,4,100,2.5
+Nicole Opper,Film,5.0,3,100,1.0
+Salem Abaalhareth,Mathematics,3.9,9,100,2.0
+Christopher Rozeville,Languages,2.8,6,0,3.8
+Olga Fish,Accounting,2.0,3,0,2.7
+Denise Benetatos,Sociology,4.1,8,50,2.8
+Segal Boaz,Biology,3.6,21,0,3.5
+Maura Corcoran,Chemistry,3.7,17,100,3.3
+Marilyn Vogel,Geography,1.7,5,0,4.0
+Darrell Lim,Physics,2.6,5,0,2.8
+Elham Chishty,Psychology,4.0,23,100,1.7
+Joan Symonds,Education,4.9,9,100,1.8
+Jennifer Brock,English,3.1,4,100,2.8
+Patrick Hendricks,Psychology,3.0,18,50,3.1
+Jessica Petersen,Sociology,4.9,6,100,2.0
+Lenore Gallin,Anthropology,2.1,142,15,3.8
